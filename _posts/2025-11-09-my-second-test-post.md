@@ -47,7 +47,7 @@ So this is the real answer to "which features get picked?": the ones that vary a
 
 ### Resolution
 Resolution is the number of distinguishable groups a signature splits the contrast set into, measured in bits:
-> \text{resolution} = \log_2(\text{number of distinguishable groups})
+> $$\text{resolution} = \log_2(\text{number of distinguishable groups})$$
 
 One bit splits things in two. Two bits give four groups, three give eight, ten give about a thousand. Picking out one item among N takes at least log₂ N bits.
 Resolution has two dials, and both multiply the number of groups:
