@@ -11,29 +11,30 @@ By signatures, I mean in a much more general sense – signatures as an indicati
 
 We use signatures to distinguish one thing from another similar thing.
 
-At first thought signatures may seem like a weird topic to write a post about (the overall idea seems quite mundane, after all), but I can say without exaggerating that after a bit more thinking, the concept of signatures can offer you a string of very interesting ideas which might change how you perceive perception itself. 
+At first thought, signatures may seem like a weird topic to write a post about (the overall idea seems quite mundane, after all), but I can say without exaggerating that after a bit more thinking, the concept of signatures can offer you a string of very interesting ideas which might change how you perceive perception itself. 
 
-Before we begin, I’d like to emphasise that this post is still a work in progress, and hence is likely to keep evolving as I discover further ways of thinking about the topic. All ideas and conclusions expressed here are my own, and are the result of a series of thought exercises I gave myself to work upon while exploring the subject. Since the ideas are novel to me, I had to come up with a fair bit of terminology to represent some of the recurring concepts. These terms eventually formed the backbone of the more complex ideas, and made it much easier for me to think about them.
+Before we begin, I’d like to emphasise that this post is still a work in progress, and is therefore likely to keep evolving as I discover further ways of thinking about the topic. All ideas and conclusions expressed here are my own, and are the result of a series of thought exercises I gave myself to work upon while exploring the subject. 
 
-Most of these terms will now be covered in the first part, i.e the Foundation.
+Since the ideas are novel to me, I had to come up with a fair bit of terminology to represent some of the recurring concepts. These terms eventually formed the backbone of the more complex ideas, and made it much easier for me to think about them. Most of these terms will now be covered in the first part, i.e the Foundation.
 
 Let’s get cracking.
 
-Part 1: Foundation
+## Part 1: Foundation
 
-Definition
+### Base Set
 
 You’ll agree that any object has a set of attributes, or features, associated with it:
-• An A4 sheet of paper has many features – colour, dimensions, shape, texture, etc.
-• A skyscraper has other additional features – name of the building, average wind speed at the top floor, average number of people inside, etc.
-Now imagine a set containing all the possible features of an object type. Let’s call it the Base Set.
-A signature for a particular object type is nothing but a smaller set of features selected from this Base Set. Alternatively, in mathematical jargon, I could say:
-A signature is simply a subset of the Base Set for an object type.
+- An A4 sheet of paper has many features – colour, dimensions, shape, texture, etc.
+- A skyscraper has other additional features – name of the building, average wind speed at the top floor, average number of people inside, etc.
+
+Now imagine a set containing *all* the possible features for an object. Let’s call it the **Base Set**.
+
+A signature for a particular object is nothing but a smaller set of features (and the respective, instantiated *values* of these features) selected from this Base Set. Alternatively, mathematically I could say:
+> A signature is simply a subset of the Base Set for an object.
 Simple, right? But then an immediate question pops up:
-Which particular features are selected to be a part of the subset? And who selects them?
+> Which particular features are selected to be a part of the subset? And who selects them?
 Good question. It’s you, the discriminating agent, who selects the features. Why you select those particular features will depend on the basis for the discrimination itself.
 
-First of all, I wanted to be a bit more rigorous in defining the term “signature”, in order to separate my generalised meaning of the word from the well-understood colloquial meaning. So here’s my definition:
 
 Any kind of thing can be described along a list of attributes. An A4 sheet has a colour, a size, a weight, a texture. A skyscraper has a height, a name, a floor count, the wind speed at its roof. Gather every attribute a type of thing could be described by, and you have its Base Set.
 Two words need keeping apart. An attribute is a dimension: colour, size. A value is where one particular item sits on it: ochre, 3 cm. Two chips share their attributes; they differ in their values.
@@ -42,7 +43,8 @@ A signature is a subset of the Base Set, with a granularity chosen for each attr
 Two items are told apart when their values on the signature's attributes differ.
 
 
-Who picks, and against what
+### Discrimination
+
 Signatures don't come attached to objects. Someone picks them: the discriminating agent, whoever needs to tell things apart, for their own reasons. A signature belongs to an agent doing a task, not to the thing being looked at.
 The task has two parts. One is the goal. The other, easy to miss, is the contrast set: the things the item must be told apart from. Your friend is easy to pick out of a crowd of strangers and hard to pick out next to their twin. Same friend, same goal, different contrast set, different signature needed.
 The contrast set also separates two jobs that look alike:
@@ -53,6 +55,7 @@ Why some attributes earn a place
 An attribute helps only if it varies across the contrast set. Every A4 sheet is 210 × 297 mm, so size can't tell one A4 sheet from another. It can only tell A4 from A5. In the wrong contrast set, an attribute carries nothing.
 The second test is redundancy. If every twisted chip is also a small chip, checking both tells you no more than checking one. Two attributes that always move together count as one.
 So this is the real answer to "which features get picked?": the ones that vary across the contrast set and don't repeat each other.
+
 Resolution
 Resolution is the number of distinguishable groups a signature splits the contrast set into, measured in bits:
 \text{resolution} = \log_2(\text{number of distinguishable groups})
